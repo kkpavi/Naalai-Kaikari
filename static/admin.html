@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Naalai Kaikari – Admin</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page" id="admin">
+    <h2>Subscription payments</h2>
+    <label class="field"><span class="lbl">Admin key</span>
+      <input id="key" type="password" autocomplete="off"></label>
+    <button class="btn block" id="load" type="button">Show pending payments</button>
+    <p class="err-text" id="msg"></p>
+    <div id="list"></div>
+  </main>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
